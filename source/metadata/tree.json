@@ -1,0 +1,270 @@
+{
+  "sha": "dbeab379b18bd503331b9f121b4a728168251c3b",
+  "tree": [
+    {
+      "path": "source/_posts/2025总结.md",
+      "sha": "31eaf818266e88815d00865c8ac466b39e7cb6a0",
+      "type": "blob"
+    },
+    {
+      "path": "source/_posts/Agentic AI.md",
+      "sha": "1ed1afc60ffa08a69b1d84f9c91679d5749b2d7d",
+      "type": "blob"
+    },
+    {
+      "path": "source/_posts/ai agent+vla+rl+slam.md",
+      "sha": "1a127285062c1d46a663c17da74d48b7aafad888",
+      "type": "blob"
+    },
+    {
+      "path": "source/_posts/cs231n（1）.md",
+      "sha": "d5cdcd47696a06f37d3aebcfbd8eecda0f8115a7",
+      "type": "blob"
+    },
+    {
+      "path": "source/_posts/大二上项目总结.md",
+      "sha": "57ff0e28d4811597132c15fa10571054ca9464c1",
+      "type": "blob"
+    },
+    {
+      "path": "source/_posts/大二寒假实践（1）.md",
+      "sha": "de43e60cd74cc8ad890bfc23b0ed4af8e89358a1",
+      "type": "blob"
+    },
+    {
+      "path": "source/_posts/数据库agent.md",
+      "sha": "f31191e8eb3509484b87a0824c9bb6f31da73c85",
+      "type": "blob"
+    },
+    {
+      "path": "source/_posts/本科应该如何学习（期末周有感）.md",
+      "sha": "c2586dd448fbc69fb66f9cdc2d0cb3440996802b",
+      "type": "blob"
+    },
+    {
+      "path": "source/_posts/概率论.md",
+      "sha": "615598c11ccef7229fa3fdd4f9ca52da3e54ec32",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/1.jpg",
+      "sha": "3b91ae16a3c922afd5fb9582e601dc1729199776",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/2.png",
+      "sha": "e363be05597c5a9cf9431b9a4bfa5e3b61724bd6",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/3.png",
+      "sha": "f4a851c30fa1cd8dea8be0d1076c98479bbdb4d4",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/4.jpg",
+      "sha": "049904cb268d5894c1aa6f097ee65331cd311416",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/Adam1.png",
+      "sha": "7df781afe5c0018d7f951908b69cf475dbd4baa1",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/Adam2.png",
+      "sha": "20db15a4195b8f88404b9ac1bd578d0698f940f2",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/AdamW1.png",
+      "sha": "0d524a89ed61d44e7a4742b1f6096719b0d5022d",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/AdamW2.png",
+      "sha": "b4e36773dbcdca494f0db1e65655a1ff34b01e70",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/crossval.jpeg",
+      "sha": "59c9f874cbd6182ae5c4b3cb29a15ffa9f48c2be",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/dataflow.jpeg",
+      "sha": "2d2a2e5c56520ea86383df829a39de6b280dfed5",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/imagemap.jpg",
+      "sha": "0af39739d336519f28a38910cbcf14ad5712529b",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/knn.jpeg",
+      "sha": "63e45ce9a3f7826fbc4d506f6753d19756033eb7",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/linear classifier.png",
+      "sha": "3b7f8a178bd38d2693034c6b25b4e8efce8433a7",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/nneg.jpeg",
+      "sha": "a45b730589d73dad66c8d807a646c47d5ca3e105",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/ustudy.png",
+      "sha": "610dd5296424eb5835d2059dcf57716ea325caef",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/分层级的RAG.png",
+      "sha": "60e834474e6d1eddf7ad51c3b0ea942a984e84ca",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/大二上项目制答辩.jpg",
+      "sha": "13b8d9cfbad9506e4044c53d7e55ce91ecf1b119",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/总损失函数.png",
+      "sha": "c30ebbc54412f2682c48b907157adcbbfc5874ed",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论01.jpg",
+      "sha": "faf458542ccb06dd2c64ea615700ed7eca41c89e",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论02.jpg",
+      "sha": "e8a853b5242d1e852a7834b153951457fe72bd70",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论03.jpg",
+      "sha": "f30db1ca0e2b28931c759ee1dc0ff36d83feed4e",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论04.jpg",
+      "sha": "f623979036cf974430abca488a6645c0713a2586",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论05.jpg",
+      "sha": "153363f37a7ac6b8f6763bceb40d0d5ef30c9a37",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论06.jpg",
+      "sha": "10015b03d93b8fac8942fe09e40b46923d21fb4f",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论07.jpg",
+      "sha": "288bcea6b85c29e0baa37a44d18ddfe65fd2f369",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论08.jpg",
+      "sha": "b5de94d4feed17ad01c13178289d555483684b70",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论09.jpg",
+      "sha": "47c4e8f17bb178dc3b4827e5d87c990947c7d305",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论10.jpg",
+      "sha": "c07eed11d8505fd8b3e284b8fe5a480a75f4e211",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论11.jpg",
+      "sha": "9fc2c6175e82364392496f90383d83df6de6457b",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论12.jpg",
+      "sha": "d646e9881e7f03eca0bda70396602b233f7442e3",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论13.jpg",
+      "sha": "11f05cac786e220662727065e30ec176b991aa5b",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论14.jpg",
+      "sha": "490f17991a356e51323278ec8eeff3ce1eaa6228",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论15.jpg",
+      "sha": "6154757f4de75fc27b1ee4f82963d5322fea557c",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论16.jpg",
+      "sha": "f72e91948d7dbf5f48740bbafcc282298baa500d",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论17.jpg",
+      "sha": "06a01a82131003c119992462b69f9819b4f50a92",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论18.jpg",
+      "sha": "6636ab8c6187f5a9be7e5541190e4c9a023da530",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论19.jpg",
+      "sha": "dbb6304f6ef79259270338da2ddad3718ec096aa",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论20.jpg",
+      "sha": "4b17aab899e3d66864946aa7f6364a068998a04c",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论21.jpg",
+      "sha": "673512a9f2aa111a449fd8f29fe4852b1e7e6174",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论22.jpg",
+      "sha": "8d85ff67375c6aed7aa2e5fd25eff60f119a3a21",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论23.jpg",
+      "sha": "ea8e70d5d5106c4fb9af66a91925d7e29fc67ce6",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论24.jpg",
+      "sha": "2c0ec98c0ef4ae4aef57cdb590734d6c10bb4261",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/概率论25.jpg",
+      "sha": "a8406183841b550aa58354f851701a420def9381",
+      "type": "blob"
+    },
+    {
+      "path": "source/images/鞍部.png",
+      "sha": "c1d9509b623a819118d7331f7b485ed059ce62c0",
+      "type": "blob"
+    }
+  ]
+}

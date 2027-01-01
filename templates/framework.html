@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="$description">
+<title>$title</title>
+<link rel="canonical" href="$canonical">
+<link rel="icon" href="$root/mark.svg?v=$icon_version" type="image/svg+xml">
+<script>
+{
+  // Local files use the stylesheet directly. Web font preloads require CORS.
+  if (location.protocol === 'https:' || location.protocol === 'http:') {
+    for (const font of ['source-sans-3','newsreader']) {
+      const link = document.createElement('link')
+      link.rel = 'preload'
+      link.as = 'font'
+      link.type = 'font/woff2'
+      link.crossOrigin = 'anonymous'
+      link.href = '$root/fonts/' + font + '.woff2'
+      document.head.append(link)
+    }
+  }
+  const root = document.documentElement
+  root.classList.add('js')
+  // Keep bookmarks and restored reading positions still.
+  if (!location.hash && performance.getEntriesByType('navigation')[0]?.type !== 'back_forward') {
+    root.classList.add('enter')
+  }
+  let theme = new URL(location.href).searchParams.get('theme')
+  try { theme ||= localStorage.getItem('hz-theme') } catch {}
+  root.classList.toggle('dark', theme === 'dark')
+}
+</script>
+<link rel="stylesheet" href="$root/site.css?v=$css_version">
+<script src="$root/site.js?v=$js_version" defer></script>
+</head>
+<body id="top" data-page="$page">
+<a class="skip" href="#main">Skip to content</a>
+<div id="stage">
+<header class="top"><div class="bar">
+  <a class="brand" href="$root/index.html" aria-label="$name, home">
+    <span>$name</span>
+  </a>
+  <nav id="primary" aria-label="Main">$nav</nav>
+  <div class="actions">
+    <button id="theme" type="button" aria-label="Dark mode" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="moon" d="M20.7 14A9.1 9.1 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g></svg>
+    </button>
+  </div>
+</div></header>
+<main id="main">$content</main>
+<footer><span>© $name</span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+</div>
+$dialog
+</body></html>

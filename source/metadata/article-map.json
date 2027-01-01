@@ -1,0 +1,105 @@
+{
+  "snapshot": "dbeab379b18bd503331b9f121b4a728168251c3b",
+  "posts": [
+    {
+      "title": "大二寒假实践（1）",
+      "cat": "Tech",
+      "date": "2026-02-02",
+      "slug": "2026/02/02/大二寒假实践（1）/"
+    },
+    {
+      "title": "ai agent+vla+rl+slam",
+      "cat": "Tech",
+      "date": "2026-01-28",
+      "slug": "2026/01/28/ai agent+vla+rl+slam/"
+    },
+    {
+      "title": "cs231n（1）",
+      "cat": "Tech",
+      "date": "2026-01-23",
+      "slug": "2026/01/23/cs231n（1）/"
+    },
+    {
+      "title": "数据库agent",
+      "cat": "Tech",
+      "date": "2026-01-20",
+      "slug": "2026/01/20/数据库agent/"
+    },
+    {
+      "title": "Agentic AI",
+      "cat": "Tech",
+      "date": "2026-01-19",
+      "slug": "2026/01/19/Agentic AI/"
+    },
+    {
+      "title": "概率论",
+      "cat": "Tech",
+      "date": "2026-01-13",
+      "slug": "2026/01/13/概率论/"
+    },
+    {
+      "title": "本科应该如何学习（期末周有感）",
+      "cat": "Life",
+      "date": "2026-01-13",
+      "slug": "2026/01/13/本科应该如何学习（期末周有感）/"
+    },
+    {
+      "title": "大二上项目总结",
+      "cat": "Tech",
+      "date": "2025-12-26",
+      "slug": "2025/12/26/大二上项目总结/"
+    },
+    {
+      "title": "2025总结",
+      "cat": "Life",
+      "date": "2025-12-26",
+      "slug": "2025/12/26/2025总结/"
+    }
+  ],
+  "images": {
+    "大二上项目制答辩.jpg": "post-01.jpg",
+    "ustudy.png": "post-02.png",
+    "分层级的RAG.png": "post-03.png",
+    "nneg.jpeg": "post-04.jpeg",
+    "knn.jpeg": "post-05.jpeg",
+    "crossval.jpeg": "post-06.jpeg",
+    "linear classifier.png": "post-07.png",
+    "imagemap.jpg": "post-08.jpg",
+    "总损失函数.png": "post-09.png",
+    "dataflow.jpeg": "post-10.jpeg",
+    "鞍部.png": "post-11.png",
+    "Adam1.png": "post-12.png",
+    "Adam2.png": "post-13.png",
+    "AdamW1.png": "post-14.png",
+    "AdamW2.png": "post-15.png",
+    "4.jpg": "post-16.jpg",
+    "1.jpg": "post-17.jpg",
+    "3.png": "post-18.png",
+    "2.png": "post-19.png",
+    "概率论01.jpg": "post-20.jpg",
+    "概率论02.jpg": "post-21.jpg",
+    "概率论03.jpg": "post-22.jpg",
+    "概率论04.jpg": "post-23.jpg",
+    "概率论05.jpg": "post-24.jpg",
+    "概率论06.jpg": "post-25.jpg",
+    "概率论07.jpg": "post-26.jpg",
+    "概率论08.jpg": "post-27.jpg",
+    "概率论09.jpg": "post-28.jpg",
+    "概率论10.jpg": "post-29.jpg",
+    "概率论11.jpg": "post-30.jpg",
+    "概率论12.jpg": "post-31.jpg",
+    "概率论13.jpg": "post-32.jpg",
+    "概率论14.jpg": "post-33.jpg",
+    "概率论15.jpg": "post-34.jpg",
+    "概率论16.jpg": "post-35.jpg",
+    "概率论17.jpg": "post-36.jpg",
+    "概率论18.jpg": "post-37.jpg",
+    "概率论19.jpg": "post-38.jpg",
+    "概率论20.jpg": "post-39.jpg",
+    "概率论21.jpg": "post-40.jpg",
+    "概率论22.jpg": "post-41.jpg",
+    "概率论23.jpg": "post-42.jpg",
+    "概率论24.jpg": "post-43.jpg",
+    "概率论25.jpg": "post-44.jpg"
+  }
+}

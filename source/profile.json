@@ -1,0 +1,200 @@
+{
+  "name": "Haobo Zhang",
+  "nameZh": "张皓博",
+  "initials": "HZ",
+  "portrait": "files/haobo-zhang.webp",
+  "portraitFocus": [
+    50,
+    50
+  ],
+  "description": "Haobo Zhang is a third-year undergraduate at Beihang University interested in robotics and dexterous manipulation.",
+  "bio": [
+    "I’m currently a third-year undergraduate in the Embodied Intelligence Experimental Class at **[Beihang University](place:beihang)**.",
+    "Since March 2026, I’ve been learning from [Prof. Yiming Li](advisor:thu) and his team at the **[Spatial Intelligence Lab](place:thu)** in **[Tsinghua University’s College of AI](affiliation:thu)**. I’m also a research intern at **[Litchi](place:litchi)**, where I’ve worked under Prof. Li’s guidance since April 2026.",
+    "My research focuses on **robotics and dexterous manipulation**. My vision is to bring embodied AGI into every home for the benefit of all humanity."
+  ],
+  "github": "https://github.com/zhanghb3",
+  "email": "3771514160@qq.com",
+  "scholar": null,
+  "experience": [
+    {
+      "place": "Beihang University",
+      "url": "https://ev.buaa.edu.cn/",
+      "logo": "files/beihang.jpg",
+      "mark": "beihang",
+      "role": "Undergraduate",
+      "detail": "Embodied Intelligence Experimental Class",
+      "start": "2024"
+    },
+    {
+      "place": "Spatial Intelligence Lab",
+      "url": "https://github.com/THUSI-Lab",
+      "logo": "files/thu-si-lab.png",
+      "mark": "thu",
+      "role": "Research Intern",
+      "detail": "Robotics and dexterous manipulation",
+      "start": "2026-03",
+      "advisor": {
+        "name": "Prof. Yiming Li",
+        "url": "https://collegeai.tsinghua.edu.cn/en/People/Full_time_PI/Yiming_Li.htm"
+      },
+      "affiliation": "College of AI, Tsinghua University",
+      "affiliationUrl": "https://collegeai.tsinghua.edu.cn/en/"
+    },
+    {
+      "place": "Litchi",
+      "url": "https://www.litchibot.com/",
+      "logo": "files/litchi.svg",
+      "mark": "litchi",
+      "role": "Research Intern",
+      "start": "2026-04",
+      "detail": "Robotics and dexterous manipulation"
+    }
+  ],
+  "publications": [
+    {
+      "title": "SHARE-0: Scaling Human Experience Across Robotic Embodiments",
+      "authors": [
+        {
+          "name": "Haoran Liao",
+          "affiliation": "1",
+          "mark": "*"
+        },
+        {
+          "name": "Haobo Zhang",
+          "affiliation": "2",
+          "mark": "*"
+        },
+        {
+          "name": "Yantang Qu",
+          "affiliation": "3",
+          "mark": "*"
+        },
+        {
+          "name": "Wanqi Zhong",
+          "affiliation": "1",
+          "mark": "*"
+        },
+        {
+          "name": "Jiawei Li",
+          "affiliation": "1",
+          "mark": ""
+        },
+        {
+          "name": "Taodi Wang",
+          "affiliation": "1",
+          "mark": ""
+        },
+        {
+          "name": "Yuhan Liu",
+          "affiliation": "1",
+          "mark": ""
+        },
+        {
+          "name": "Haoxuan Zhang",
+          "affiliation": "1",
+          "mark": ""
+        },
+        {
+          "name": "Zhuojun Zhong",
+          "affiliation": "1",
+          "mark": ""
+        },
+        {
+          "name": "Zheng Xu",
+          "affiliation": "1",
+          "mark": ""
+        },
+        {
+          "name": "Chenfeng Fu",
+          "affiliation": "1",
+          "mark": ""
+        },
+        {
+          "name": "Qingyu Ren",
+          "affiliation": "1",
+          "mark": ""
+        },
+        {
+          "name": "Jiakang Jin",
+          "affiliation": "1",
+          "mark": ""
+        },
+        {
+          "name": "Bingrui Zhao",
+          "affiliation": "2",
+          "mark": ""
+        },
+        {
+          "name": "Yuxin Li",
+          "affiliation": "2",
+          "mark": ""
+        },
+        {
+          "name": "Tianyu Xin",
+          "affiliation": "1",
+          "mark": ""
+        },
+        {
+          "name": "Haomin Li",
+          "affiliation": "1",
+          "mark": ""
+        },
+        {
+          "name": "Weitao Xiong",
+          "affiliation": "1",
+          "mark": ""
+        },
+        {
+          "name": "Chi Wan",
+          "affiliation": "1",
+          "mark": ""
+        },
+        {
+          "name": "Heyang Yu",
+          "affiliation": "1",
+          "mark": ""
+        },
+        {
+          "name": "Yiming Wang",
+          "affiliation": "1",
+          "mark": ""
+        },
+        {
+          "name": "Pengyang Liu",
+          "affiliation": "1",
+          "mark": ""
+        },
+        {
+          "name": "Liyi Luo",
+          "affiliation": "1",
+          "mark": ""
+        },
+        {
+          "name": "Xiaoyu Tian",
+          "affiliation": "1",
+          "mark": ""
+        },
+        {
+          "name": "Yiming Li",
+          "affiliation": "1",
+          "mark": "†"
+        }
+      ],
+      "venue": "arXiv",
+      "links": {
+        "Paper": null,
+        "Project": null,
+        "Code": null,
+        "Model": null
+      },
+      "teaser": "files/share-0-teaser.png",
+      "teaserAlt": "SHARE-0 aligns human and robot motions during training and transfers skills to four robotic hands and two grippers.",
+      "affiliations": {
+        "1": "Tsinghua University",
+        "2": "Beihang University",
+        "3": "Sun Yat-sen University"
+      }
+    }
+  ]
+}
