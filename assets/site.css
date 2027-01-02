@@ -131,6 +131,7 @@ footer a span{font-family:var(--sans);font-size:1.17em}
   display:inline-block;margin:0 .12em 0 .04em;vertical-align:.06em}
 @media screen{
   .identity h1{font-size:min(clamp(43px,4.7vw,60px),11.2cqi)}
+  .intro p{font-weight:350}
 }
 
 h1{font:485 clamp(43px,4.7vw,60px)/1.04 var(--serif);letter-spacing:-.021em}
