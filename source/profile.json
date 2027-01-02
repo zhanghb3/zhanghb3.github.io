@@ -10,7 +10,7 @@
   "description": "Haobo Zhang is a third-year undergraduate at Beihang University interested in robotics and dexterous manipulation.",
   "bio": [
     "I’m currently a third-year undergraduate in the Embodied Intelligence Experimental Class at **[Beihang University](place:beihang)**.",
-    "Since March 2026, I’ve been learning from [Prof. Yiming Li](advisor:thu) and his team at the **[Spatial Intelligence Lab](place:thu)** in **[Tsinghua University’s College of AI](affiliation:thu)**. I’m also a research intern at **[Litchi](place:litchi)**, where I’ve worked under Prof. Li’s guidance since April 2026.",
+    "Since March 2026, I’ve been learning from [Prof. Yiming Li](advisor:thu) and his team in the **[Spatial Intelligence Lab](place:thu)** at the **[College of AI (CAI), Tsinghua University](affiliation:thu)**. I’m also a research intern at **[Litchi](place:litchi)**, where I’ve worked under Prof. Li’s guidance since April 2026.",
     "My research focuses on **robotics and dexterous manipulation**. My vision is to bring embodied AGI into every home for the benefit of all humanity."
   ],
   "github": "https://github.com/zhanghb3",
@@ -39,7 +39,7 @@
         "url": "https://collegeai.tsinghua.edu.cn/en/People/Full_time_PI/Yiming_Li.htm"
       },
       "affiliation": "College of AI, Tsinghua University",
-      "affiliationUrl": "https://collegeai.tsinghua.edu.cn/en/"
+      "affiliationUrl": "https://collegeai.tsinghua.edu.cn/"
     },
     {
       "place": "Litchi",

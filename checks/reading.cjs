@@ -65,6 +65,7 @@ async function test(){
     assert((await p.locator('.event').nth(2).textContent()).includes('Research Intern'))
     const bio=await p.locator('.intro').innerText()
     assert(bio.includes('learning from') && bio.includes('My vision') && !bio.includes('I want'))
+    assert(bio.includes('in the Spatial Intelligence Lab at the College of AI (CAI), Tsinghua University.'))
     assert(bio.trim().endsWith('My vision is to bring embodied AGI into every home for the benefit of all humanity.'))
     assert.equal(await p.locator('.event').count(),3)
     await p.locator('.identity').waitFor()
@@ -84,7 +85,7 @@ async function test(){
     assert.equal(await p.locator('.logo img').evaluateAll(imgs=>imgs.filter(x=>x.clientWidth>0&&x.naturalWidth>0).length),3)
     assert.equal(await p.locator('.copy-email').innerText(),'Email')
     assert.equal(await p.locator('.links a[href^="mailto:"]').count(),0)
-    for(const [label,url] of [['Beihang University','https://ev.buaa.edu.cn/'],['Spatial Intelligence Lab','https://github.com/THUSI-Lab'],['Tsinghua University’s College of AI','https://collegeai.tsinghua.edu.cn/en/']]){
+    for(const [label,url] of [['Beihang University','https://ev.buaa.edu.cn/'],['Spatial Intelligence Lab','https://github.com/THUSI-Lab'],['College of AI (CAI), Tsinghua University','https://collegeai.tsinghua.edu.cn/']]){
       const link=p.getByRole('link',{name:label,exact:true}).and(p.locator('.intro strong a'))
       assert.equal(await link.getAttribute('href'),url)
       assert.equal(await link.getAttribute('target'),'_blank')
